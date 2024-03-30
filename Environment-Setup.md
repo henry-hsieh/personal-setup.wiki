@@ -1,6 +1,6 @@
 # Setting Up the Linux Environment
 
-To utilize the full features of the Linux environment, additional setups are required alongside installing the scripts.
+To utilize the full features of the Linux environment, additional setups are required alongside [installing](https://github.com/henry-hsieh/personal-setup?tab=readme-ov-file#installation) the environment.
 
 ## Binaries You May Need to Install
 
