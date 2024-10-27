@@ -17,9 +17,12 @@ The environment provides preset initial files, i.e., `.bashrc` and `.cshrc`, for
 
 ## Appearances
 
-The environment uses [base16-shell](https://github.com/chriskempson/base16-shell) to manage themes. Because the C shell script is not provided by base16-shell, you should change your shell to bash. Type `base16_<Tab>` in the CLI, and then the following [FZF](#fzf) window will pop out. Choose your favorate theme and execute it in bash shell.
+The environment uses [tinty](https://github.com/tinted-theming/tinty), which is a [theming manager](https://github.com/tinted-theming/home) of base16 and base24, to manage themes.
 
-![base16-shell](images/base16-shell.png)
+- The gallery can be found [here](https://tinted-theming.github.io/base16-gallery/). You can type `tinty list` in CLI to see the full list of the themes.
+- Type `tinty apply theme-name` in CLI to apply your favorite theme.
+
+![tinty-apply](images/tinty-apply.png)
 
 ## Utilities
 ### FZF
